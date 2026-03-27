@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+  --primary: #4b7e2a;
+  --secondary: #d4af37;
+  --tertiary: #5d4037;
+  --neutral: #faf9f6;
+  --text-dark: #2c1e16;
+
+  --gold: #d4af37;
+  --gold-soft: #e4c76a;
+  --dark-bg: #0d0b09;
+  --dark-bg-2: #17120d;
+  --line: rgba(212, 175, 55, 0.22);
+  --glass: rgba(12, 10, 8, 0.46);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--dark-bg);
+  color: #f4ede2;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at center, rgba(212, 175, 55, 0.05) 0%, transparent 30%),
+    radial-gradient(circle at top, rgba(212, 175, 55, 0.04) 0%, transparent 24%),
+    linear-gradient(180deg, var(--dark-bg-2) 0%, var(--dark-bg) 100%);
+}
+
+/* SPLASH */
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background:
+    radial-gradient(circle at center, rgba(212, 175, 55, 0.07) 0%, transparent 24%),
+    linear-gradient(180deg, #18120d 0%, #090705 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--gold-soft);
+  text-align: center;
+  overflow: hidden;
+}
+
+.logo-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-circle {
+  width: 290px;
+  height: 290px;
+  border-radius: 50%;
+  border: 2px solid rgba(212, 175, 55, 0.34);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  position: relative;
+  box-shadow:
+    0 0 0 1px rgba(212, 175, 55, 0.06) inset,
+    0 0 40px rgba(212, 175, 55, 0.08);
+}
+
+.logo-large {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--gold-soft);
+  text-transform: uppercase;
+  text-shadow:
+    0 0 8px rgba(212, 175, 55, 0.12),
+    0 0 20px rgba(212, 175, 55, 0.08);
+}
+
+.logo-subtitle {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: rgba(228, 199, 106, 0.82);
+  letter-spacing: 0.01em;
+}
+
+.splash-tagline {
+  margin-top: 24px;
+  font-size: 13px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(228, 199, 106, 0.62);
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  background: rgba(8, 8, 8, 0.34);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  z-index: 100;
+}
+
+.logo-small-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-small {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.12);
+}
+
+/* MENU PLACEHOLDER */
+.menu-placeholder {
+  min-height: 100vh;
+  padding: 120px 20px 40px;
+  text-align: center;
+  background:
+    radial-gradient(circle at top, rgba(212, 175, 55, 0.04) 0%, transparent 25%),
+    linear-gradient(180deg, #15100c 0%, #0b0907 100%);
+}
+
+.menu-placeholder h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  color: var(--gold-soft);
+  margin-bottom: 12px;
+}
+
+.menu-placeholder p {
+  font-size: 15px;
+  color: rgba(244, 237, 226, 0.78);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .logo-circle {
+    width: 250px;
+    height: 250px;
+    padding: 24px;
+  }
+
+  .logo-large {
+    font-size: 29px;
+  }
+
+  .logo-subtitle {
+    font-size: 13px;
+  }
+
+  .splash-tagline {
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    margin-top: 20px;
+  }
+
+  .logo-small {
+    font-size: 18px;
+  }
+
+  .navbar {
+    height: 62px;
+  }
+}
